@@ -1,0 +1,6 @@
+{
+  "name": "BharatStay & Dine - WhatsApp AI Bookings & Commission Engine",
+  "description": "Book hotels and restaurants across India with intelligent WhatsApp AI support, secure UPI & card payments, and automated monetization tracking for all reservations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
